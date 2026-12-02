@@ -40,22 +40,32 @@ export default function Home() {
               <CardCarousel>
                 <article className='promotion-card'>
                   <div className='promotion-visual'>
-                    <img src='/promo-optimist.png' alt='옵티미스트 안심촉촉 프로모션' />
+                    <img src='/promo-echinacea.jpg' alt='이뮤니티 에키네시아 면역 케어 프로모션' />
                   </div>
                   <div className='promotion-content'>
-                    <h3>[홈리빙] 옵티미스트 안심촉촉 프로모션</h3>
-                    <p>안심은 깊게, 촉촉함은 길게, 세균 걱정 없는 안심 가습, 옵티미스트로 다가오는 건조한 겨울을 준비하세요.</p>
-                    <ExternalLink href='https://www.amway.co.kr/notifications/promotion/detail?notificationCode=00496303&amp;noticeType=PROMOTION' className='btn btn-primary' ariaLabel='프로모션 자세히 보기' track={{ contentType: 'promotion', contentId: 'promo-optimist', contentName: '옵티미스트 안심촉촉 프로모션' }}>자세히 보기</ExternalLink>
+                    <h3>[영양건강] 이뮤니티 에키네시아 면역 케어 프로모션</h3>
+                    <p>꼭 챙겨야 할 면역 상비템, 뉴트리라이트 이뮤니티 에키네시아로 겨울철 면역 케어를 준비하세요.</p>
+                    <ExternalLink href='https://www.amway.co.kr/notifications/promotion/detail?notificationCode=00500301&amp;noticeType=PROMOTION' className='btn btn-primary' ariaLabel='프로모션 자세히 보기' track={{ contentType: 'promotion', contentId: 'promo-echinacea', contentName: '이뮤니티 에키네시아 면역 케어 프로모션' }}>자세히 보기</ExternalLink>
                   </div>
                 </article>
                 <article className='promotion-card'>
                   <div className='promotion-visual'>
-                    <img src='/promo-nutrilite-gift.png' alt='밀크씨슬 이엑스 프로모션' />
+                    <img src='/promo-amway-queen.jpg' alt='암웨이 퀸 홀리데이 쿠킹 프로모션' />
                   </div>
                   <div className='promotion-content'>
-                    <h3>[영양건강] 밀크씨슬 이엑스 프로모션</h3>
-                    <p>소중한 분께 건강을 전할 수 있도록 뉴트리라이트 밀크씨슬을 특별한 기프트 패키지로 만나보세요.</p>
-                    <ExternalLink href='https://www.amway.co.kr/notifications/promotion/detail?notificationCode=00497301&noticeType=PROMOTION&searchPromotionStatus=progress&page=0' className='btn btn-primary' ariaLabel='프로모션 자세히 보기' track={{ contentType: 'promotion', contentId: 'promo-milkthistle', contentName: '밀크씨슬 이엑스 프로모션' }}>자세히 보기</ExternalLink>
+                    <h3>[쿠킹] 암웨이 퀸 홀리데이 쿠킹 프로모션</h3>
+                    <p>논스틱 팬과 조리도구까지, 연말 풍성한 식탁을 완성할 암웨이 퀸 홀리데이 쿠킹 프로모션입니다.</p>
+                    <ExternalLink href='https://www.amway.co.kr/notifications/promotion/detail?notificationCode=00501301&amp;noticeType=PROMOTION' className='btn btn-primary' ariaLabel='프로모션 자세히 보기' track={{ contentType: 'promotion', contentId: 'promo-amway-queen', contentName: '암웨이 퀸 홀리데이 쿠킹 프로모션' }}>자세히 보기</ExternalLink>
+                  </div>
+                </article>
+                <article className='promotion-card'>
+                  <div className='promotion-visual'>
+                    <img src='/promo-optimist.jpg' alt='옵티미스트 안심촉촉 프로모션' />
+                  </div>
+                  <div className='promotion-content'>
+                    <h3>[홈리빙] 옵티미스트 안심촉촉 프로모션</h3>
+                    <p>안심은 깊게, 촉촉함은 길게, 세균 걱정 없는 안심 가습, 옵티미스트로 다가오는 건조한 겨울을 준비하세요.</p>
+                    <ExternalLink href='https://www.amway.co.kr/notifications/promotion/detail?notificationCode=00496303&amp;noticeType=PROMOTION&amp;searchPromotionStatus=progress&amp;page=1' className='btn btn-primary' ariaLabel='프로모션 자세히 보기' track={{ contentType: 'promotion', contentId: 'promo-optimist', contentName: '옵티미스트 안심촉촉 프로모션' }}>자세히 보기</ExternalLink>
                   </div>
                 </article>
                 <article className='promotion-card'>
@@ -65,17 +75,17 @@ export default function Home() {
                   <div className='promotion-content'>
                     <h3>[퍼스널 케어] 새티니크 클린 스캘프 프로모션</h3>
                     <p>식물 기반 과학으로 완성한 새티니크 스캘프 뉴트리션과 인텐시브 리페어 라인을 특별한 혜택으로 만나보세요.</p>
-                    <ExternalLink href='https://www.amway.co.kr/notifications/promotion/detail?notificationCode=00496304&noticeType=PROMOTION&searchPromotionStatus=progress&page=0' className='btn btn-primary' ariaLabel='프로모션 자세히 보기' track={{ contentType: 'promotion', contentId: 'promo-satinique', contentName: '새티니크 클린 스캘프 프로모션' }}>자세히 보기</ExternalLink>
+                    <ExternalLink href='https://www.amway.co.kr/notifications/promotion/detail?notificationCode=00496304&amp;noticeType=PROMOTION&amp;searchPromotionStatus=progress&amp;page=1' className='btn btn-primary' ariaLabel='프로모션 자세히 보기' track={{ contentType: 'promotion', contentId: 'promo-satinique', contentName: '새티니크 클린 스캘프 프로모션' }}>자세히 보기</ExternalLink>
                   </div>
                 </article>
                 <article className='promotion-card'>
                   <div className='promotion-visual'>
-                    <img src='/promo-atmosphere.png' alt='환승에어 필터 패키지 프로모션' />
+                    <img src='/promo-atmosphere.jpg' alt='환승에어 필터 패키지 프로모션' />
                   </div>
                   <div className='promotion-content'>
                     <h3>[홈리빙] 환승에어 필터 패키지 프로모션</h3>
-                    <p>엣모스피어·스카이·블루 공기청정기의 필터를 패키지로 구성해 특별 프로모션가로 만나는 환승에어 필터 교체 프로모션입니다.</p>
-                    <ExternalLink href='https://www.amway.co.kr/notifications/promotion/detail?notificationCode=00496301&noticeType=PROMOTION&searchPromotionStatus=progress&page=0' className='btn btn-primary' ariaLabel='프로모션 자세히 보기' track={{ contentType: 'promotion', contentId: 'promo-atmosphere-filter', contentName: '환승에어 필터 패키지 프로모션' }}>자세히 보기</ExternalLink>
+                    <p>오래된 공기와 이별할 시간, 엣모스피어·스카이·블루 공기청정기 필터 패키지를 특별 프로모션가로 만나보세요.</p>
+                    <ExternalLink href='https://www.amway.co.kr/notifications/promotion/detail?notificationCode=00496301&amp;noticeType=PROMOTION&amp;searchPromotionStatus=progress&amp;page=1' className='btn btn-primary' ariaLabel='프로모션 자세히 보기' track={{ contentType: 'promotion', contentId: 'promo-atmosphere-filter', contentName: '환승에어 필터 패키지 프로모션' }}>자세히 보기</ExternalLink>
                   </div>
                 </article>
               </CardCarousel>
@@ -103,56 +113,42 @@ export default function Home() {
                   <button
                     type='button'
                     className='promotion-visual highlight-visual'
-                    onClick={() => openHighlight('/highlight-autumn-trip.jpg', 'highlight-autumn-trip', '리더스 그룹 가을 나들이')}
+                    onClick={() => openHighlight('/highlight-ginkgo-wonju.jpg', 'highlight-ginkgo-wonju', '1371년 장수 은행나무와의 조우')}
                     aria-label='사진 크게 보기'
                   >
-                    <img src='/highlight-autumn-trip.jpg' alt='리더스 그룹 가을 나들이 단체 사진' />
+                    <img src='/highlight-ginkgo-wonju.jpg' alt='원주 반계리 천 살 넘은 은행나무' />
                   </button>
                   <div className='promotion-content'>
-                    <h3>리더스 그룹 가을 나들이</h3>
-                    <p>10월 21일 암웨이 리더스 그룹 가을 나들이가 있었어요. 속리산 산책 후, 보은 대추축제장으로 가서 맛난 대추 시식을 하고 양손 가득 쇼핑도 했답니다. 노는데 먹는데 진심인 박오팀!</p>
+                    <h3>1371년 장수 은행나무와의 조우</h3>
+                    <p>원주에 계신 소비자를 뵈러 갔다가 천 살 넘은 초고령 할배 은행나무도 보고 왔어요. 소비자께서 꼭 보여주고 싶다며 직접 운전해 데려가 줬는데요. 샛노란 은행잎 수만개가 바람에 일렁이던 장면이 아직도 생생해요. 암웨이 하면 좋은 점 중 하나, 지방에 계신 소비자 만나러 가면 그 지역 관광과 로컬인들만 아는 찐 맛집 투어가 가능합니다.</p>
                   </div>
                 </article>
                 <article className='promotion-card'>
                   <button
                     type='button'
                     className='promotion-visual highlight-visual'
-                    onClick={() => openHighlight('/highlight-abc-day.jpg', 'highlight-abc-day', '강서 ABC 소비자데이')}
+                    onClick={() => openHighlight('/highlight-flea-market.jpg', 'highlight-flea-market', '연합 홈미팅')}
                     aria-label='사진 크게 보기'
                   >
-                    <img src='/highlight-abc-day.jpg' alt='강서 암웨이 ABC 소비자데이' />
+                    <img src='/highlight-flea-market.jpg' alt='플리마켓 컨셉 연합 홈미팅 식탁' />
                   </button>
                   <div className='promotion-content'>
-                    <h3>강서 ABC 소비자데이</h3>
-                    <p>강서 암웨이 ABC(Amway Brand Center)에서 소비자데이가 열렸어요. 암웨이 오프라인 매장 투어, 퍼스널컬러 진단, 두피&피부 측정 등 다양한 프로그램을 경험해 볼 수 있는 자리였답니다.</p>
+                    <h3>연합 홈미팅</h3>
+                    <p>11월 홈미팅 컨셉은 '플리마켓'이었어요. 본인은 잘 안 쓰지만 누군가에게는 소중하게 쓰일 수 있는 물건들을 가져와 저렴하게 판매했는데요. 예쁜 옷과 샌들, 액세서리 등 다양한 물건을 저렴하게 겟 할 수 있는 기회였습니다. 그리고 풍성한 식탁이 빠질 수 없죠. 이날 유린기, 토마토 샤브 샐러드, 라따뚜이, 콩나물 잡채, 지코바 등 근사한 요리들이 식탁을 가득 채웠어요.</p>
                   </div>
                 </article>
                 <article className='promotion-card'>
                   <button
                     type='button'
                     className='promotion-visual highlight-visual'
-                    onClick={() => openHighlight('/highlight-halloween.jpg', 'highlight-halloween', '할로윈 연합 홈미팅')}
+                    onClick={() => openHighlight('/highlight-cooking-visit.jpg', 'highlight-cooking-visit', '출장 쿠킹클래스')}
                     aria-label='사진 크게 보기'
                   >
-                    <img src='/highlight-halloween.jpg' alt='할로윈 컨셉 연합 홈미팅 음식' />
+                    <img src='/highlight-cooking-visit.jpg' alt='출장 쿠킹클래스' />
                   </button>
                   <div className='promotion-content'>
-                    <h3>할로윈 연합 홈미팅</h3>
-                    <p>할로윈 컨셉으로 연합 홈미팅을 진행했어요. 마녀빗자루 오뎅탕, 유령 데코 스파게티, 양송이 해골 피자~ 암웨이 하면 똥손도 금손으로 거듭나요! 11월에는 블랙프라이데이 컨셉으로 진행할 예정이에요. 관심있는 분들 신청해 주세요!</p>
-                  </div>
-                </article>
-                <article className='promotion-card'>
-                  <button
-                    type='button'
-                    className='promotion-visual highlight-visual'
-                    onClick={() => openHighlight('/highlight-chef-cooking.jpg', 'highlight-chef-cooking', '쉐프님께 배운 가을 요리')}
-                    aria-label='사진 크게 보기'
-                  >
-                    <img src='/highlight-chef-cooking.jpg' alt='얼큰 채소 전골과 연두부 샐러드' />
-                  </button>
-                  <div className='promotion-content'>
-                    <h3>쉐프님께 배운 가을 요리</h3>
-                    <p>암웨이 쉐프님께 새로운 요리 직접 배웠어요. 얼큰 채소 전골과 연두부 샐러드인데요. 쌀쌀한 날 얼큰 국물이 정말 끝내줬어요! 맛보고 싶으신 분들 연락주세요! 출장가서 알려 드립니다~ ^^</p>
+                    <h3>출장 쿠킹클래스</h3>
+                    <p>임신과 건강상 등의 이유로 다산 홈미팅이나 분당 퀸요리 클래스에 참여할 수 없는 분도 계시죠. 그 분을 위해 출장 쿠킹클래스를 다녀왔어요. 이번 출장 쿠킹클래스에서는 냉채족발, 매콤오징어쌈, 찹쌀초콜릿케이크 알려드렸습니다. 요리는 배우고 싶은데 멀리 움직이기 힘드신 분들이라면 부담갖지 마시고 출장 쿠킹클래스 신청해 주세요!</p>
                   </div>
                 </article>
               </CardCarousel>
@@ -165,35 +161,35 @@ export default function Home() {
               <div className="landing-section-header">
                 <h2>주희의 추천템</h2>
               </div>
-              <div className='promotion-list'>
+              <div className='promotion-list recommend-list'>
                 <article className='promotion-card'>
                   <div className='promotion-visual'>
-                    <img src='/recommend-omega-drops.jpg' alt='아티스트리 스킨 뉴트리션 오메가 드롭스' />
+                    <img src='/recommend-begin.jpg' alt='뉴트리라이트 비긴' />
                   </div>
                   <div className='promotion-content'>
-                    <h3>[아티스트리] 스킨 뉴트리션 오메가 드롭스</h3>
-                    <p>뉴트리라이트 농장에서 자란 화이트 치아씨드의 오메가 3·6·7·9가 피부 장벽을 채워 24시간 촉촉한 광채 피부로 가꿔주는 99% 식물 유래 페이셜 오일 세럼입니다.</p>
-                    <ExternalLink href='https://www.amway.co.kr/shop/beauty/skin-care/skin-care-serum-ample/p/128047K' className='btn btn-primary' ariaLabel='제품 자세히 보기' track={{ contentType: 'recommend', contentId: '128047K', contentName: '아티스트리 스킨 뉴트리션 오메가 드롭스' }}>자세히 보기</ExternalLink>
+                    <h3>[뉴트리라이트] 비긴</h3>
+                    <p>유익균이 필요로 하는 영양원을 공급해 건강한 장 환경의 토대를 만들어가는 데일리 장 건강 스타터입니다.</p>
+                    <ExternalLink href='https://www.amway.co.kr/shop/nutrition/basic/probiotic-fibers/p/342624K' className='btn btn-primary' ariaLabel='제품 자세히 보기' track={{ contentType: 'recommend', contentId: '342624K', contentName: '뉴트리라이트 비긴' }}>자세히 보기</ExternalLink>
                   </div>
                 </article>
                 <article className='promotion-card'>
                   <div className='promotion-visual'>
-                    <img src='/recommend-allocare.jpg' alt='뉴트리라이트 앨로케어' />
+                    <img src='/recommend-jelly-cleanser.jpg' alt='아티스트리 스킨 뉴트리션 밸런싱 젤리 클렌저' />
                   </div>
                   <div className='promotion-content'>
-                    <h3>[뉴트리라이트] 앨로케어</h3>
-                    <p>피카오 프레토·아세로라·계피 세 가지 식물을 배합한 복합물이 콧물, 재채기, 코막힘 등 코 과민반응 개선에 도움을 주는 개별인정형 건강기능식품입니다.</p>
-                    <ExternalLink href='https://www.amway.co.kr/shop/nutrition/functional/p/110860K' className='btn btn-primary' ariaLabel='제품 자세히 보기' track={{ contentType: 'recommend', contentId: '110860K', contentName: '뉴트리라이트 앨로케어' }}>자세히 보기</ExternalLink>
+                    <h3>[아티스트리] 스킨 뉴트리션 밸런싱 젤리 클렌저</h3>
+                    <p>피부에는 순한 약산성, 젤리처럼 찰진 거품으로 잔여감 없이 말끔하게 클렌징해 주는 젤 클렌저입니다.</p>
+                    <ExternalLink href='https://www.amway.co.kr/beauty-solution2/p/123792J' className='btn btn-primary' ariaLabel='제품 자세히 보기' track={{ contentType: 'recommend', contentId: '123792J', contentName: '아티스트리 스킨 뉴트리션 밸런싱 젤리 클렌저' }}>자세히 보기</ExternalLink>
                   </div>
                 </article>
                 <article className='promotion-card'>
                   <div className='promotion-visual'>
-                    <img src='/recommend-gh-atocream.jpg' alt='g&h 너리쉬 아토 크림' />
+                    <img src='/recommend-sa8-prewash.jpg' alt='SA8 프리워시 스프레이 세제' />
                   </div>
                   <div className='promotion-content'>
-                    <h3>[g&amp;h] 너리쉬 아토 크림</h3>
-                    <p>건성·민감성 피부의 피부장벽 강화를 돕는 저자극 포뮬러로 영유아부터 성인까지 온 가족이 함께 쓸 수 있는 바디 크림입니다.</p>
-                    <ExternalLink href='https://www.amway.co.kr/shop/personal-care/body-care/body-moisturizer/p/319578K' className='btn btn-primary' ariaLabel='제품 자세히 보기' track={{ contentType: 'recommend', contentId: '319578K', contentName: 'g&h 너리쉬 아토 크림' }}>자세히 보기</ExternalLink>
+                    <h3>[암웨이홈] SA8 프리워시 스프레이 세제</h3>
+                    <p>기름·오일·잉크·구두약 등 찌든 때와 얼룩 제거에 효과적인, 생분해성 계면활성제를 함유한 세탁 전 프리워시 스프레이 세제입니다.</p>
+                    <ExternalLink href='https://www.amway.co.kr/shop/home/detergent/laundry-care/p/110403K' className='btn btn-primary' ariaLabel='제품 자세히 보기' track={{ contentType: 'recommend', contentId: '110403K', contentName: 'SA8 프리워시 스프레이 세제' }}>자세히 보기</ExternalLink>
                   </div>
                 </article>
               </div>

@@ -2184,7 +2184,7 @@ button:disabled {
   height: 320px;
   margin-top: 24px;
   object-fit: cover;
-  object-position: center 45%;
+  object-position: 40% 0%;
   border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
 }
@@ -2771,4 +2771,249 @@ button.promotion-visual {
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
+}
+
+/* ============ 연말 시즌 오버레이 (미리보기: ?season=snow|holiday|glow) ============ */
+
+/* ---- A. 윈터 스노우 — 차분한 겨울 배경 + 눈 내리는 효과 ---- */
+html[data-season='snow'] {
+  --bg-accent: linear-gradient(165deg, #e6edf6 0%, #f3f7fb 55%, #eaf0f7 100%);
+}
+
+html[data-season='snow'] body::before,
+html[data-season='snow'] body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-repeat: repeat;
+  z-index: 6000;
+}
+
+html[data-season='snow'] body::before {
+  background-image:
+    radial-gradient(3px 3px at 30px 40px, rgba(140, 165, 195, 0.75), transparent 70%),
+    radial-gradient(2px 2px at 120px 150px, rgba(140, 165, 195, 0.6), transparent 70%),
+    radial-gradient(2.5px 2.5px at 200px 70px, rgba(140, 165, 195, 0.8), transparent 70%),
+    radial-gradient(2px 2px at 260px 200px, rgba(140, 165, 195, 0.55), transparent 70%),
+    radial-gradient(3px 3px at 320px 120px, rgba(140, 165, 195, 0.7), transparent 70%),
+    radial-gradient(2px 2px at 60px 240px, rgba(140, 165, 195, 0.65), transparent 70%),
+    radial-gradient(2.5px 2.5px at 170px 310px, rgba(140, 165, 195, 0.75), transparent 70%),
+    radial-gradient(2px 2px at 300px 330px, rgba(140, 165, 195, 0.6), transparent 70%);
+  background-size: 380px 380px;
+  animation: season-snow-near 18s linear infinite;
+}
+
+html[data-season='snow'] body::after {
+  background-image:
+    radial-gradient(4.5px 4.5px at 80px 90px, rgba(165, 185, 210, 0.85), transparent 70%),
+    radial-gradient(4px 4px at 240px 40px, rgba(165, 185, 210, 0.65), transparent 70%),
+    radial-gradient(5px 5px at 150px 220px, rgba(165, 185, 210, 0.8), transparent 70%),
+    radial-gradient(4px 4px at 330px 300px, rgba(165, 185, 210, 0.6), transparent 70%),
+    radial-gradient(4.5px 4.5px at 30px 300px, rgba(165, 185, 210, 0.7), transparent 70%);
+  background-size: 420px 420px;
+  animation: season-snow-far 28s linear infinite;
+}
+
+@keyframes season-snow-near {
+  to {
+    background-position: 0 380px;
+  }
+}
+
+@keyframes season-snow-far {
+  to {
+    background-position: 0 420px;
+  }
+}
+
+html[data-season='snow'] #landing-hero-title::after {
+  content: ' ❄️';
+}
+
+/* ---- B. 홀리데이 가랜드 — 따뜻한 배경 + 전구 장식 + 레드/그린 포인트 ---- */
+html[data-season='holiday'] {
+  --bg-accent: linear-gradient(165deg, #fbf1e4 0%, #fdf8ee 55%, #f9eedd 100%);
+  --brand: #a4303f;
+  --brand-strong: #7e2430;
+  --brand-soft: #f3ddd9;
+  --accent: #2f7d4f;
+  --accent-bg: #e2efe6;
+  --gradient-brand: linear-gradient(135deg, #a4303f 0%, #c24a3f 55%, #e0a45a 100%);
+}
+
+html[data-season='holiday'] body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 26px;
+  pointer-events: none;
+  z-index: 6000;
+  background-image:
+    radial-gradient(circle 4px at 12px 9px, #d64545 3.5px, transparent 5px),
+    radial-gradient(circle 4px at 44px 15px, #f0b429 3.5px, transparent 5px),
+    radial-gradient(circle 4px at 76px 9px, #3d8f5f 3.5px, transparent 5px),
+    radial-gradient(circle 4px at 108px 15px, #d64545 3.5px, transparent 5px),
+    radial-gradient(circle 4px at 140px 9px, #3b6fd4 3.5px, transparent 5px),
+    radial-gradient(circle 4px at 172px 15px, #f0b429 3.5px, transparent 5px);
+  background-repeat: repeat-x;
+  background-size: 192px 26px;
+  filter: drop-shadow(0 0 4px rgba(240, 180, 60, 0.55));
+}
+
+html[data-season='holiday'] #landing-hero-title::after {
+  content: ' 🎄';
+}
+
+/* ---- C. 골든 글로우 — 샴페인 배경 + 전구 보케 + 골드 포인트 ---- */
+html[data-season='glow'] {
+  --bg-accent: linear-gradient(165deg, #f7ecd9 0%, #fcf5e9 55%, #f5e8cf 100%);
+  --brand: #9a5a10;
+  --brand-strong: #74440b;
+  --brand-soft: #f4e5c8;
+  --accent: #b8860b;
+  --accent-bg: #f6e9cb;
+  --gradient-brand: linear-gradient(135deg, #9a5a10 0%, #d19a2e 55%, #efd08a 100%);
+}
+
+html[data-season='glow'] body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 6000;
+  background-image:
+    radial-gradient(circle 55px at 12% 14%, rgba(240, 180, 60, 0.38), transparent 70%),
+    radial-gradient(circle 40px at 85% 8%, rgba(232, 120, 80, 0.28), transparent 70%),
+    radial-gradient(circle 65px at 78% 42%, rgba(240, 200, 90, 0.3), transparent 70%),
+    radial-gradient(circle 38px at 8% 62%, rgba(235, 160, 70, 0.26), transparent 70%),
+    radial-gradient(circle 50px at 92% 80%, rgba(240, 190, 90, 0.3), transparent 70%);
+  filter: blur(16px);
+  animation: season-glow-breathe 7s ease-in-out infinite alternate;
+}
+
+@keyframes season-glow-breathe {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+html[data-season='glow'] .sidebar-abo-photo {
+  box-shadow: 0 0 0 4px rgba(233, 184, 90, 0.6), 0 6px 28px rgba(180, 120, 40, 0.28);
+}
+
+html[data-season='glow'] #landing-hero-title::after {
+  content: ' ✨';
+}
+
+/* ---- D. 연말 조합 — 눈송이 + 상단 가랜드 + 골드 링 + 샴페인 배경 ---- */
+html[data-season='yearend'] {
+  --bg-accent: linear-gradient(165deg, #f7ecd9 0%, #fcf5e9 55%, #f5e8cf 100%);
+  --brand: #9a5a10;
+  --brand-strong: #74440b;
+  --brand-soft: #f4e5c8;
+  --accent: #b8860b;
+  --accent-bg: #f6e9cb;
+  --gradient-brand: linear-gradient(135deg, #9a5a10 0%, #d19a2e 55%, #efd08a 100%);
+}
+
+html[data-season='yearend'] body::before,
+html[data-season='yearend'] body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-repeat: repeat;
+  z-index: 6000;
+}
+
+html[data-season='yearend'] body::before {
+  background-image:
+    radial-gradient(3px 3px at 30px 40px, rgba(140, 165, 195, 0.75), transparent 70%),
+    radial-gradient(2px 2px at 120px 150px, rgba(140, 165, 195, 0.6), transparent 70%),
+    radial-gradient(2.5px 2.5px at 200px 70px, rgba(140, 165, 195, 0.8), transparent 70%),
+    radial-gradient(2px 2px at 260px 200px, rgba(140, 165, 195, 0.55), transparent 70%),
+    radial-gradient(3px 3px at 320px 120px, rgba(140, 165, 195, 0.7), transparent 70%),
+    radial-gradient(2px 2px at 60px 240px, rgba(140, 165, 195, 0.65), transparent 70%),
+    radial-gradient(2.5px 2.5px at 170px 310px, rgba(140, 165, 195, 0.75), transparent 70%),
+    radial-gradient(2px 2px at 300px 330px, rgba(140, 165, 195, 0.6), transparent 70%);
+  background-size: 380px 380px;
+  animation: season-snow-near 18s linear infinite;
+}
+
+html[data-season='yearend'] body::after {
+  background-image:
+    radial-gradient(4.5px 4.5px at 80px 90px, rgba(165, 185, 210, 0.85), transparent 70%),
+    radial-gradient(4px 4px at 240px 40px, rgba(165, 185, 210, 0.65), transparent 70%),
+    radial-gradient(5px 5px at 150px 220px, rgba(165, 185, 210, 0.8), transparent 70%),
+    radial-gradient(4px 4px at 330px 300px, rgba(165, 185, 210, 0.6), transparent 70%),
+    radial-gradient(4.5px 4.5px at 30px 300px, rgba(165, 185, 210, 0.7), transparent 70%);
+  background-size: 420px 420px;
+  animation: season-snow-far 28s linear infinite;
+}
+
+html[data-season='yearend'] .app::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 30px;
+  pointer-events: none;
+  z-index: 6001;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='30' viewBox='0 0 192 30'%3E%3Cpath d='M0 4 Q48 26 96 4 Q144 26 192 4' fill='none' stroke='%231f5c33' stroke-width='2.5'/%3E%3Cpath d='M0 4 Q48 26 96 4 Q144 26 192 4' fill='none' stroke='%232e7d4f' stroke-width='7' stroke-dasharray='2.5 3'/%3E%3Cpath d='M0 4 Q48 26 96 4 Q144 26 192 4' fill='none' stroke='%233d8f5f' stroke-width='4' stroke-dasharray='1.5 4' stroke-dashoffset='2'/%3E%3Cline x1='48' y1='15' x2='48' y2='17.5' stroke='%231f5c33' stroke-width='1.5'/%3E%3Ccircle cx='48' cy='21' r='3.8' fill='%23c53030'/%3E%3Cline x1='144' y1='15' x2='144' y2='17.5' stroke='%231f5c33' stroke-width='1.5'/%3E%3Ccircle cx='144' cy='21' r='3.8' fill='%23c53030'/%3E%3Cpath d='M96 5 L89 1 L89 9 Z' fill='%23c53030'/%3E%3Cpath d='M96 5 L103 1 L103 9 Z' fill='%23c53030'/%3E%3Ccircle cx='96' cy='5' r='2.2' fill='%23c53030'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 192px 30px;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.25));
+}
+
+html[data-season='yearend'] .sidebar-abo-photo {
+  box-shadow: 0 0 0 4px rgba(233, 184, 90, 0.6), 0 6px 28px rgba(180, 120, 40, 0.28);
+}
+
+html[data-season='yearend'] #landing-hero-title::after {
+  content: ' ✨';
+}
+
+/* 연말 조합 추가: 버튼 크리스마스 그라데이션 + 추천템 선물 리본 */
+html[data-season='yearend'] .btn {
+  background: linear-gradient(135deg, #1f7a45 0%, #1f7a45 42%, #a4303f 58%, #a4303f 100%);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+html[data-season='yearend'] .recommend-list .promotion-visual {
+  position: relative;
+}
+
+html[data-season='yearend'] .recommend-list .promotion-visual::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='64' viewBox='0 0 16 64'%3E%3Crect width='16' height='64' fill='%23a4303f'/%3E%3Ctext x='11' y='57' fill='white' font-family='Arial, Helvetica, sans-serif' font-size='9.5' font-style='italic' font-weight='bold' transform='rotate(-90 11 57)'%3EAmway%3C/text%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='16' viewBox='0 0 64 16'%3E%3Crect width='64' height='16' fill='%23a4303f'/%3E%3Ctext x='13' y='12' fill='white' font-family='Arial, Helvetica, sans-serif' font-size='10' font-style='italic' font-weight='bold'%3EAmway%3C/text%3E%3C/svg%3E");
+  background-repeat: repeat-y, repeat-x;
+  background-position: calc(18% - 8px) 0, 0 calc(18% - 8px);
+  background-size: 16px auto, auto 16px;
+}
+
+html[data-season='yearend'] .recommend-list .promotion-visual::after {
+  content: '🎀';
+  position: absolute;
+  left: 18%;
+  top: 18%;
+  transform: translate(-50%, -50%) rotate(-14deg);
+  font-size: 5.4rem;
+  pointer-events: none;
+  z-index: 3;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
 }

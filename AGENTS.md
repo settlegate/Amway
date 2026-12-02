@@ -92,3 +92,20 @@ npm run dev
 - `BrandRail` 마크업은 `Home.tsx` 등 개별 페이지에 직접 복사하지 말고, 반드시 `BrandRail.tsx`를 통해 사용해야 합니다. 브랜드 레일의 내용이나 구조를 수정할 때는 `BrandRail.tsx` 또는 `PageLayout.tsx`만 수정하면 모든 일반 페이지에 자동으로 적용됩니다.
 - 관리자 페이지(`/joohee0229`, `/admin` 등)는 `PageLayout`을 사용하지 않고 독립적인 레이아웃을 유지합니다.
 - 프로모션 카드(`.promotion-card`)의 본문 문구는 `<br>` 등 강제 줄바꿈 없이 한 문장으로 작성합니다. 줄바꿈 위치는 CSS(`text-align: justify`, `letter-spacing: -0.02em`)에 맡겨 첫 줄부터 양끝이 꽉 차게 정렬되고, 마지막 줄은 자연 정렬되도록 합니다.
+
+## 월별 콘텐츠 업데이트 규칙
+
+### 놓칠 수 없는 프로모션 — 카드 이미지는 암웨이 메인 배너 사용
+
+- `Home.tsx` "놓칠 수 없는 프로모션" 카드 이미지는 `https://www.amway.co.kr/main?clear=true` 상단 캐러셀의 공식 배너(`w_mainBnr_*.jpg`, 540x270)를 사용합니다. 별도 제품 컷을 만들거나 임의 이미지를 쓰지 않습니다.
+- 매칭은 이름이 아니라 `notificationCode`로 합니다 — 메인 페이지에서 `a[href*=notificationCode]` 안의 `img`를 추출하면 배너 이미지 ↔ 프로모션 공지가 바로 대응됩니다.
+- amway.co.kr 페이지는 DataDome 봇 차단으로 curl 조회가 안 되므로 목록 추출은 브라우저(Orca 탭의 `orca eval` 등)에서 합니다. 이미지 CDN(`media.amway.co.kr`, `/_ui/_noticeImg/`)은 curl로 바로 다운로드됩니다.
+- 저장은 `frontend/public/promo-<제품-slug>.jpg`에 원본 그대로(리사이즈 불필요). 교체로 미사용이 된 기존 이미지는 삭제해 `public/`을 정리합니다.
+- 메인 배너에 없는 프로모션은 기존 이미지를 유지하거나, 프로모션 상세 페이지의 `_noticeImg/.../prod_*.png` 중 대표 컷을 사용합니다.
+- 카드 내용도 함께 갱신합니다 — `h3`는 `[카테고리] 공식 프로모션명`, `p`는 한 문장 소개, `href`는 실제 암웨이 공지 URL(사용자가 보내준 `app.goo.gl` 단축 링크는 302 대상 주소로 풀어서 사용), `track.contentId/contentName`도 맞춥니다.
+
+### 그 외 월별 항목
+
+- `EventCalendar.tsx`의 `EVENTS`는 `eventDate(일, 시, 분)`가 보는 달 기준 날짜를 만들므로, 일자·시간·장소·제목만 매달 갈아끼우면 됩니다. `/api/seminars` DB 일정과 합쳐져 표시됩니다.
+- "주희의 추천템" 카드 이미지는 각 제품 페이지의 공식 제품 사진(`media.amway.co.kr/.../<코드>_1_640*.jpg`, 640px)을 `recommend-<slug>.jpg`로 저장해 사용하고, 문구는 제품 페이지의 meta description을 한 문장으로 다듬습니다.
+- "지난달 주희 하이라이트"는 사용자가 보내준 사진·문구 그대로 사용합니다 — 회전·크롭하지 않고 리사이즈(`sips -Z 1200`, jpg 85)만 합니다. 카드 썸네일은 CSS가 정사각형으로 중앙 크롭합니다.

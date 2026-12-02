@@ -18,6 +18,26 @@ export function applyTheme(theme: Theme) {
   }
 }
 
+export function applySeasonFromURL() {
+  try {
+    const season = new URLSearchParams(window.location.search).get('season')
+    if (
+      season === 'snow' ||
+      season === 'holiday' ||
+      season === 'glow' ||
+      season === 'yearend'
+    ) {
+      document.documentElement.dataset.season = season
+    } else if (season === 'off') {
+      delete document.documentElement.dataset.season
+    } else {
+      document.documentElement.dataset.season = 'yearend'
+    }
+  } catch {
+    /* storage unavailable */
+  }
+}
+
 export function getInitialTheme(): Theme {
   try {
     const saved = localStorage.getItem(STORAGE_KEY)
